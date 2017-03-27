@@ -1,6 +1,6 @@
-# To Rebuild and Test the Dashboard Overlay,
+# To Rebuild the Dashboard Overlay,
 
-Once you are done with the changed,  
+Once done with the changes,  
 Go to **"C:\openvr-master\samples\build\helloworldoverlay"**  
 Open the helloworldoverlay VCXPROJ File  
 **Make sure that in the helloworldoverlay project settings, in the C/C++. Language settings, Disable Language Extensions is set to No**  
