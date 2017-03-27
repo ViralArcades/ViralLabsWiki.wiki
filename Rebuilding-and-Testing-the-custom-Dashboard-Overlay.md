@@ -8,5 +8,6 @@ Build the project, AND YOUR DONE.
 
 ## To TEST  
 Execute the helloworldoverlay executable in  
-**C:\DashboardOverlay\samples\bin\win64** , put on the headset and simply launch the dashboard overlay  
+**C:\DashboardOverlay\samples\bin\win64**  
+put on the headset and simply launch the dashboard overlay  
 **NOTE** the executable must be running for the overlay to stay
