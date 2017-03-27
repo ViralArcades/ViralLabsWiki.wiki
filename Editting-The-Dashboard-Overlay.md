@@ -51,3 +51,6 @@ ui->label_2->setText("Currently Playing : "+CurGame);
 ### matchProcessName  
 The function takes in a processID and a processName.  
 The function gets the process name and checks if it matches processName and then returns a boolean
+
+## building or testing the Dashboard overlay  
+For building or testing the dashboard overlay, go [here](https://github.com/DayVidZhou/ViralLabsWiki/wiki/Build-Test-the-Dashboard-Overlay)
