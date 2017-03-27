@@ -12,4 +12,4 @@ When you are done with a feature and you want to push it to the root project
 simply click the collab dropdown menu, describe the change and publish the changes.  
 
 ## For More  
-For working with the [Overlay]()
+For working with the [Overlay](https://github.com/DayVidZhou/ViralLabsWiki/wiki/Editting-The-Dashboard-Overlay)
