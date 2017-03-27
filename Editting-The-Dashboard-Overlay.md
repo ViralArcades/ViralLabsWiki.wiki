@@ -3,6 +3,11 @@ The Qt project file is located in "**C:\DashboardOverlay\samples\helloworldoverl
 Must have Qt creator to edit the overlay  
 The files worked on are overlaywidget.h and overlaywidget.cpp (for adding functionality) and overlaywidget.ui for the ui of the overlay widget.
 
+* [Working With UI Component](#ui-component)
+* [Code Documentation](#code-documentation)
+* [Build & Test the Dashboard overlay](#build--test-the-dashboard-overlay)
+
+
 # UI Component  
 This is mainly done in the overlaywidget.ui file. When you double click the file in the Qt creator IDE, it will open it in the design tab of the IDE.  
 The UI is mainly made up of vertical layouts which is used to line things up vertically or horizontally.  
@@ -52,5 +57,17 @@ ui->label_2->setText("Currently Playing : "+CurGame);
 The function takes in a processID and a processName.  
 The function gets the process name and checks if it matches processName and then returns a boolean
 
-## building or testing the Dashboard overlay  
-For building or testing the dashboard overlay, go [here](https://github.com/DayVidZhou/ViralLabsWiki/wiki/Build-Test-the-Dashboard-Overlay)
+# Build & Test the Dashboard overlay  
+
+### To Build
+Once done with the changes, save the Qt project and 
+Go to **"C:\DashboardOverlay\samples\build\helloworldoverlay"**  
+Open the helloworldoverlay VCXPROJ File  
+**Make sure that in the helloworldoverlay project settings, in the C/C++. Language settings, Disable Language Extensions is set to No**  
+Build the project, AND YOUR DONE.
+
+### To Test
+Execute the helloworldoverlay executable in  
+**C:\DashboardOverlay\samples\bin\win64**  
+put on the headset and simply launch the dashboard overlay  
+**NOTE** the executable must be running for the overlay to stay
