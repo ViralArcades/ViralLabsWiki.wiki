@@ -13,7 +13,7 @@ This page will describe the purpose of and how each prefab works in the environm
 
 # NVR Player  
 The Controller for the player in the environment.  
-From the NewtonVR asset and has the feature to interact with objects and the feature to replace the controller model with custom models.
+From the NewtonVR asset and has a camera and the feature to interact with objects and the feature to replace the controller model with custom models.
 
 ### Head  
 This object acts as the eyes of the player.
