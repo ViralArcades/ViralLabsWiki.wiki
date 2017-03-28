@@ -76,4 +76,6 @@ This Objects acts as the button to start the game.
 Has the [StartGame](StartGame) Script and a collider for the laser from the hand models to hit.  
 
 # WorkingCategoryDisk  
-s
+The main Prefab for the interactable disk.  
+Holds the [Set Height](Set-Height) Script which sets the heights dynamically, and the **Activate** Script which simply plays the disk start up animation.  
+ 
