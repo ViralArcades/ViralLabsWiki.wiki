@@ -1,14 +1,14 @@
-This page will describe the purpose of and how each prefab works in the environment.
+This page will describe the purpose of and how each non-static Asset works in the environment.
 
 * [NVR Player](#nvr-player)
 * [Sci-Fi Hand 2](#sci-fi-hand-model)
-* [Hand Position]()
-* [Panels]()
-* [SteamGameInter]()
-* [Timer 1]()
-* [FinalPosition]()
-* [Projectors]()
-* [Holographic Button 2]()
+* [Hand Position](#hand-position)
+* [Panels](#panels)
+* [SteamGameInter](#steamgameinter)
+* [Timer](timer)
+* [FinalPosition](#finalposition)
+* [Projectors](#projectors)
+* [Holographic Button](#holographic-button)
 * [WorkingCategoryDisk]()
 
 # NVR Player  
@@ -31,7 +31,45 @@ The collider prefab will be placed in the Hand Physical Collider slot and needs 
 The trigger prefab simply needs a Collider with **Is Trigger** and is placed in the Hand slot.  
 
 # Sci-fi Hand Model  
-The prefab model to replace the custom model and also will have hold the laser logic.  
+The prefab model to replace the custom model and also will have hold the laser and setup logic.
+The prefab has the [Hand Setup]() script made to ensure the model works as anticipated.   
 The prefab has a crystal GameObject within it which is placed where the triangular source of light is on the palm.  
 The Crystal GameObject is oriented so that the down direction is pointing directly out of the palm. The Crystal GameObject also has a line renderer component which is used by the [Laser]() script (also attached to the Crystal) to draw the laser when an important object is hit.
 
+# Hand Position  
+An Object used to place the hand models correctly in the environment.  
+On play of the scene , the transform of the hand models are set to some arbitrary values, placing them in a undesirable place. To avoid that, the desirable transform values of the hand model are stored in the Hand Position GameObject. So that as soon as the scene starts, the gloves transform values are taken from the Hand Position transform.
+
+# Panels  
+This Prefab holds all the panel screen assets and the animation and logic pertaining to each panels in the environment.  
+The main Panel is a canvas to hold all the screens. It holds the [SerialUISummoner]() script which deals with the order which the screens appear and disappear.  
+
+### GlowingKey  
+Each of the GlowingKey asset has a canvas group component and an animator and represents a section of the panel.  
+The canvas group is used due to the alpha control which helps make it seem like the screens are fading and blinking in and out.  
+The animator holds the animation clip of making the screens appear and disappear and is used by the [SerialUISummoner]() script.  
+
+**GlowingKey (1)** holds the **thumbnail** asset which has an image component to show the thumbnail and the [Panel Display]() Script which holds all the thumbnails and trailers for each game.  
+
+**GlowingKey (2)** holds the **RawImage** asset which has a Raw Image component to display the trailer on, an Audio Source for sound from the trailer and the [Play Video]() Script which handles playing the trailer and setting the audio source accordingly.  
+
+**GlowingKey (3)** holds a panel with text within it. The text shows the difficulty rating for the game.  
+
+**GlowingKey (4)** holds a panel with description text within it. The description is set by the [Panel Display]() Script.  
+
+# SteamGameInter  
+Made for the sole purpose of holding the [Game Interact]() script. This is for the process of going into and out of the game.  
+
+# Timer  
+A canvas Holds the **TimerText** asset wwhich is a text and holds the [Timer]() Script which deals with the count down timer of the game.
+
+# FinalPosition  
+An object used to symbolize the final location of the player after the starting sequence. The transform values are used by the [Fade]() Script to move the player.  
+
+# Projectors  
+There is a Projector Prefab for every category disk in the environment.  
+Each projector has a [Follow Spinner]() Script which makes the projector move with the disks.  
+Each projector also holds a spotlight with a **Light Shafts** Script which lets the spotlights become volumetric and look as if it is projecting the disks.  
+
+# Holographic Button  
+s
