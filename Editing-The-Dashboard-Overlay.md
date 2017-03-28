@@ -34,6 +34,7 @@ declared a QTime variable called "time" which is initialized to 1 hour, by the g
 #define Min 0;
 #define Sec 0;
 ```  
+**NOTE:** To change how long the player plays, just change those constants and [rebuild](#build--test-the-dashboard-overlay) the project  
 to count down the **addSecs(-1)** function is called and then the global constants are then set to the values in time and the function repeats every second.  
 The zero variable is used so that when the time gets to 0 it will stop counting down  
 to set the text label in the UI use:
