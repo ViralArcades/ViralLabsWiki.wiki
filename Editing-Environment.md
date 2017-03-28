@@ -9,7 +9,7 @@ This page will describe the purpose of and how each non-static Asset works in th
 * [FinalPosition](#finalposition)
 * [Projectors](#projectors)
 * [Holographic Button](#holographic-button)
-* [WorkingCategoryDisk]()
+* [WorkingCategoryDisk](#workingcategorydisk)
 
 # NVR Player  
 The Controller for the player in the environment.  
@@ -72,4 +72,8 @@ Each projector has a [Follow Spinner]() Script which makes the projector move wi
 Each projector also holds a spotlight with a **Light Shafts** Script which lets the spotlights become volumetric and look as if it is projecting the disks.  
 
 # Holographic Button  
+This Objects acts as the button to start the game.  
+Has the [StartGame](StartGame) Script and a collider for the laser from the hand models to hit.  
+
+# WorkingCategoryDisk  
 s
