@@ -78,4 +78,16 @@ Has the [StartGame](StartGame) Script and a collider for the laser from the hand
 # WorkingCategoryDisk  
 The main Prefab for the interactable disk.  
 Holds the [Set Height](Set-Height) Script which sets the heights dynamically, and the **Activate** Script which simply plays the disk start up animation.  
- 
+Each disk represents a category of games and holds 4 games on each disk.
+
+### How Disks Works  
+Based off the **letter spinner** asset from the NewtonVR asset package.  
+For each disk, there is a Rigidbody and Collider needed for it to be interactable. A hinge joint component where the connected Body is a Rigidbody located in the center of the disk and the hinge joint is set so that the disk can only rotate in the z axis. The object which holds the rigidbody for the connected body is the parent object of the disk. There is a [Spinner](Spinner) Script attached which handles the logic to determine which quadrant is currently selected.  
+The model of the disks are held as child objects in the disk called **Disks**.  
+Sibling to each disk GameObject, is two GameObjects. **ArrowRight**, which points to the current quadrant and a **TextResult** which shows what the currently selected quadrant is, from **A** to **D**.  
+To test if the **ArrowRight** is placed accurately, enable the mesh renderer of the **TextResult** and play the scene and rotate the disk to see when the letter changes.
+
+### How Disks Revolve around player  
+Similar to how the disks work, There is a large invisible disk "**CategorySpinner**" which the player is placed in the center of. Each of the 4 disks is placed in one quadrant of the **CategorySpinner**. Like the game disks, the **CategorySpinner** has a hinge joint component with the connected body on a Rigidbody located in the center. There is a Rigidbody and a collider component, but the Collider for the **CategorySpinner** is placed below ground since it never needs to come in contact with the player and also the Colliders of the game disks would interfere.  
+The **CategorySpinner** also holds a similar spinner script without the need to set a parent rigidbody when gripped.  
+The **CategorySpinner** also has a animator component attached which holds the animations of the disks.
