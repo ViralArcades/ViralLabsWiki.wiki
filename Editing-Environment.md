@@ -43,19 +43,37 @@ On play of the scene , the transform of the hand models are set to some arbitrar
 # Panels  
 This Prefab holds all the panel screen assets and the animation and logic pertaining to each panels in the environment.  
 The main Panel is a canvas to hold all the screens. It holds the [SerialUISummoner](SerialUISummoner) script which deals with the order which the screens appear and disappear.  
+Each immediate child object holds a canvas group component to control the alpha of the child objects, and a animator component which holds the animation to fade and blink in and out.  
 
-### GlowingKey  
-Each of the GlowingKey asset has a canvas group component and an animator and represents a section of the panel.  
-The canvas group is used due to the alpha control which helps make it seem like the screens are fading and blinking in and out.  
-The animator holds the animation clip of making the screens appear and disappear and is used by the [SerialUISummoner](SerialUISummoner) script.  
+### Canvas Object  
+Holds the translucent background image.
 
-**GlowingKey (1)** holds the **thumbnail** asset which has an image component to show the thumbnail and the [Panel Display]() Script which holds all the thumbnails and trailers for each game.  
+### titlepanel Object  
+Holds the text for the title which changes as the disks are spun.
 
-**GlowingKey (2)** holds the **RawImage** asset which has a Raw Image component to display the trailer on, an Audio Source for sound from the trailer and the [Play Video]() Script which handles playing the trailer and setting the audio source accordingly.  
+### Thumbnails Objects  
+Holds the thumbnail image for that spot for each game. Has the [thumbnail](thumbnail) script which handles which image is displayed for each game and also deals with setting the image as the large overlaying image. Also has a outline to show when it is selected. The Thumbnail object also holds the [PanelDisplay](PanelDisplay) script which deals with interpreting the letter given by the disk to be what category and game. also sets the trailer and the game path.
 
-**GlowingKey (3)** holds a panel with text within it. The text shows the difficulty rating for the game.  
+### video Object  
+Holds a image object which has a [PlayVideo](PlayVideo) script that deals with when to play the trailer and sets the movie texture to the material. 
 
-**GlowingKey (4)** holds a panel with description text within it. The description is set by the [Panel Display]() Script.  
+### playbutton Object  
+has a playbutton object which has a [StartGame](StartGame) script and collider which when the laser hovers over tells the laser script that it is on the play button. And also sends the signal to the **SteamGameInter** object to start the game.
+
+### descriptionpanel Object  
+holds a description object which has a text component specific for each game.
+
+### ratinglabel Object  
+holds a image object for the border image of the rating label and a text object for the "APPROVAL" text.
+
+### difficulty Object  
+Much like the rating label but for difficulty.
+
+### ratingpanel Object  
+holds a image object for the border image for the rating and a text object for the specific rating for each game.
+
+### difficultypanel Object  
+holds a image object for the border image for the difficulty and another image object for the specific difficulty for each game.
 
 # SteamGameInter  
 Made for the sole purpose of holding the [Game Interact]() script. This is for the process of going into and out of the game.  
