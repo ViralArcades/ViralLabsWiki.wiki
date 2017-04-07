@@ -55,7 +55,7 @@ Holds the text for the title which changes as the disks are spun.
 Holds the thumbnail image for that spot for each game. Has the [thumbnail](thumbnail) script which handles which image is displayed for each game and also deals with setting the image as the large overlaying image. Also has a outline to show when it is selected. The Thumbnail object also holds the [PanelDisplay](PanelDisplay) script which deals with interpreting the letter given by the disk to be what category and game. also sets the trailer and the game path.
 
 ### video Object  
-Holds a image object which has a [PlayVideo](PlayVideo) script that deals with when to play the trailer and sets the movie texture to the material. 
+Holds a image object which has a [PlayVideo](PlayVideo) script that deals with when to play the trailer and sets the movie texture to the material. The movie texture is set by the [PanelDisplay](PanelDisplay) script.
 
 ### playbutton Object  
 has a playbutton object which has a [StartGame](StartGame) script and collider which when the laser hovers over tells the laser script that it is on the play button. And also sends the signal to the **SteamGameInter** object to start the game.
