@@ -45,6 +45,6 @@ The next section deals with whether something that is intractable with the laser
            }
 
 Next part of the code checks if the object hit is to be emphasized and if it is, then emphasize it.  
-The part after checks what type of oject was hit, if it was the play button or a thumbnail or a overlay. (all others do not matter).  
+The part after checks what type of oject was hit, if it was the play button or a thumbnail or a overlay and then sets the corresponding boolean to true if it was hit or else false. (all other objects hit do not matter).  
 The part after deals with what happens if nothing was hit by the raycast initialized.  
 The mark and laser is disabled, and if lasthit existed, set it back to where it was before.
