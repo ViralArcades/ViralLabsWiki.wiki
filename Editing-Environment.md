@@ -22,7 +22,7 @@ Has a camera component and the **Steam VR_Fade** script which is steams class fo
 ### NVR Hand  
 This is a script attached to the left hand and right hand objects and deals with interactivity what buttons are used to hold and use objects.  
 The Hold Button will be the button used to interact with objects such as picking up objects or in our environment rotate the disks. While interacting with the object, the objects rigidbody will appear in the Rigidbody slot in the component.  
-The NVR Hand script has been edited to add the [Steam VR_Tracked Controller]() script on play, in order to track what buttons on the controller has been pressed.
+The NVR Hand script has been edited to add the **Steam VR Tracked Controller** script on play, in order to track what buttons on the controller has been pressed.
 
 ### Using Custom Models  
 To use custom models must have  
