@@ -1,5 +1,5 @@
 # Quick Project Overview
-The Qt project file is located in "**C:\DashboardOverlay\samples\helloworldoverlay**"  
+The Qt project file is located in "**C:\openvr-master\samples\helloworldoverlay**"  
 Must have Qt creator to edit the overlay  
 The files worked on are overlaywidget.h and overlaywidget.cpp (for adding functionality) and overlaywidget.ui for the ui of the overlay widget.
 
