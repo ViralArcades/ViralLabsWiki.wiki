@@ -19,7 +19,7 @@ This section is to help with the initial set up to get the overlay working and u
     cd openvr-master
     git clone https://github.com/DayVidZhou/ViralLabsWiki.git .
 ```  
-   now you will have all the files for the overlay
+   now you will have all the files for the overlay  
 3. To test to see if it worked go [here](###to-test)  
 # UI Component  
 This is mainly done in the overlaywidget.ui file. When you double click the file in the Qt creator IDE, it will open it in the design tab of the IDE.  
