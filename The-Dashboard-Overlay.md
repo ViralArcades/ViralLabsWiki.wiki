@@ -3,13 +3,24 @@ The Qt project file is located in "**C:\openvr-master\samples\helloworldoverlay*
 Must have Qt creator to edit the overlay  
 The files worked on are overlaywidget.h and overlaywidget.cpp (for adding functionality) and overlaywidget.ui for the ui of the overlay widget.
 
-*[Setting Up](#setting-up)
+* [Setting Up](#setting-up)
 * [Working With UI Component](#ui-component)
 * [Code Documentation](#code-documentation)
 * [Build & Test the Dashboard overlay](#build--test-the-dashboard-overlay)
 
-# Setting Up
-
+# Setting Up  
+This section is to help with the initial set up to get the overlay working and up and running on the computers
+1. download git bash
+2. download Qt5.6.2 from [this link](https://download.qt.io/official_releases/qt/5.6/5.6.2/)
+2. open git bash and type (press enter after each line) 
+```bash
+    cd c:
+    mkdir openvr-master
+    cd openvr-master
+    git clone https://github.com/DayVidZhou/ViralLabsWiki.git .
+```  
+   now you will have all the files for the overlay
+3. To test to see if it worked go [here](###to-test)  
 # UI Component  
 This is mainly done in the overlaywidget.ui file. When you double click the file in the Qt creator IDE, it will open it in the design tab of the IDE.  
 The UI is mainly made up of vertical layouts which is used to line things up vertically or horizontally.  
@@ -64,13 +75,13 @@ The function gets the process name and checks if it matches processName and then
 
 ### To Build
 Once done with the changes, save the Qt project and 
-Go to **"C:\DashboardOverlay\samples\build\helloworldoverlay"**  
+Go to **"C:\openvr-master\samples\build\helloworldoverlay"**  
 Open the helloworldoverlay VCXPROJ File  
 **Make sure that in the helloworldoverlay project settings, in the C/C++. Language settings, Disable Language Extensions is set to No**  
 Build the project, AND YOUR DONE.
 
 ### To Test
 Execute the helloworldoverlay executable in  
-**C:\DashboardOverlay\samples\bin\win64**  
+**C:\openvr-master\samples\bin\win64**  
 put on the headset and simply launch the dashboard overlay  
 **NOTE** the executable must be running for the overlay to stay
