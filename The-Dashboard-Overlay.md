@@ -11,13 +11,18 @@ The files worked on are overlaywidget.h and overlaywidget.cpp (for adding functi
 # Setting Up  
 This section is to help with the initial set up to get the overlay working and up and running on the computers
 1. download git bash
+2. download CMake from [here](https://cmake.org/download/)
+3. install C++ in visual studio
 2. download Qt5.6.2 from [this link](https://download.qt.io/official_releases/qt/5.6/5.6.2/)  
 3. open git bash and type (run one line at a time) 
 ```bash
      cd c:
-     mkdir openvr-master
-     cd openvr-master
+     mkdir openvr-master; cd openvr-master
      git clone https://github.com/DayVidZhou/ViralLabsWiki.git .
+     cd samples
+     rm -r build
+     mkdir build; cd build
+     cmake .. -G "Visual Studio 14 2015 Win64" -DCMAKE_PREFIX_PATH=C:/Qt/Qt5.6.2/5.6/winrt_x64_msvc2015/lib/cmake
 ```  
 now you will have all the files for the overlay  
 4. To test to see if it worked go [here](###to-test)  
