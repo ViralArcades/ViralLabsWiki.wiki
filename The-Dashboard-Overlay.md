@@ -12,8 +12,7 @@ The files worked on are overlaywidget.h and overlaywidget.cpp (for adding functi
 This section is to help with the initial set up to get the overlay working and up and running on the computers
 1. download git bash
 2. download Qt5.6.2 from [this link](https://download.qt.io/official_releases/qt/5.6/5.6.2/){:target="_blank"}  
-<a href="example.com" target="_blank">New Tab</a>  
-[link name](url_link){:target="_blank"}
+<a href="example.com" target="_blank">New Tab</a>
 3. open git bash and type (run one line at a time) 
 ```bash
      cd c:
