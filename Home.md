@@ -5,6 +5,5 @@ This is a wiki to help future developers start, navigate and develop further for
 
 [Getting Started](https://github.com/DayVidZhou/ViralLabsWiki/wiki/Getting-Started)
 
-**All directories are for David's Computer**
 
 March 2017
