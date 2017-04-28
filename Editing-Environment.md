@@ -1,4 +1,8 @@
-This page will describe the purpose of and how each non-static Asset works in the environment.
+# Starting Off
+Create a folder in the D drive called Environment and have the project folder called EnvironmentProject but the actual project name will be Environment project
+
+#Assets
+This section will describe the purpose of and how each non-static Asset works in the environment.
 
 * [NVR Player](#nvr-player)
 * [Sci-Fi Hand 2](#sci-fi-hand-model)
